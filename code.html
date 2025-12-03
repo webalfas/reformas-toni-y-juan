@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es" style="scroll-behavior: smooth;">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Página de inicio: Toni y Juan - Estilo Editorial</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#3B82F6", "accent": "#FBBF24", "background-light": "#F9FAFB",
+            "background-dark": "#0D1117", "text-light": "#1F2937",
+            "text-dark": "#E5E7EB", "surface": "rgba(255, 255, 255, 0.05)", "border-color": "rgba(255, 255, 255, 0.1)",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px" },
+          boxShadow: {
+            'glow-primary': '0 0 15px 5px rgba(59, 130, 246, 0.15)',
+            'glow-accent': '0 0 15px 5px rgba(251, 191, 36, 0.1)',
+          }
+        },
+      },
+    }
+  </script>
+  <style type="text/tailwindcss">
+    body {
+        background-color: #0D1117;
+        color: #E5E7EB;
+    }
+    .glassmorphism {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .form-input {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.1);
+      color: #E5E7EB;
+    }
+    .form-input:focus {
+      --tw-ring-color: var(--tw-color-accent);
+      border-color: var(--tw-color-accent);
+      background: rgba(255, 255, 255, 0.08);
+    }
+</style>
+</head>
+
+<body class="font-display bg-background-dark text-text-dark">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden bg-background-dark">
+    <header
+      class="fixed top-4 left-4 right-4 z-50 flex items-center justify-between whitespace-nowrap rounded-xl glassmorphism px-4 sm:px-6 py-3 shadow-lg mx-auto max-w-7xl">
+      <div class="flex items-center gap-3 text-text-dark">
+        <div class="size-10 rounded-full overflow-hidden border border-border-color">
+          <img src="logo.png" alt="Reformas Toni y Juan Logo" class="w-full h-full object-cover">
+        </div>
+        <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Toni y Juan</h2>
+      </div>
+      <div class="hidden md:flex flex-1 justify-end gap-8">
+        <div class="flex items-center gap-9">
+          <a class="text-sm font-medium leading-normal text-gray-300 hover:text-white transition-colors"
+            href="servicios.html">Servicios</a>
+          <a class="text-sm font-medium leading-normal text-gray-300 hover:text-white transition-colors"
+            href="quienes-somos.html">Quiénes somos</a>
+          <a class="text-sm font-medium leading-normal text-gray-300 hover:text-white transition-colors"
+            href="proyectos.html">Proyectos</a>
+          <a class="text-sm font-medium leading-normal text-gray-300 hover:text-white transition-colors"
+            href="#contacto">Contacto</a>
+        </div>
+        <a href="#contacto"
+          class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-accent text-gray-900 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-colors shadow-glow-accent">
+          <span class="truncate">Pedir presupuesto</span>
+        </a>
+      </div>
+      <button id="mobile-menu-btn"
+        class="md:hidden flex items-center justify-center size-10 rounded-lg border border-border-color bg-surface">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </header>
+    <main class="flex-grow">
+      <section class="relative w-full h-screen flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style='background-image: linear-gradient(rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.8) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBKa8UpmrlocchH-XQLAvjsXTvDJ29Xcm2DoTLNrUsVMNQlF3cuYFMfayVU-ix-IG2jWrVtekE_S29R79X530DooDVq4g8bvnqZ4FlTqqBWwkC3dSJ5v-s-XvOUncedWdE442oEd1m_3HdewmnNGWbsFayyaHkZVOoYbgb9fAyeoDKepWz5Y3gXs2DCrfC0tOw3llRspAqdxQj7wlz-c4FODxTthDSmAzZhuMMCpezrorN6xu41lzFhTwHX5QG6O2KltL3VB7IWFRw");'>
+        </div>
+        <div class="relative z-10 flex flex-col items-center gap-8 text-center max-w-4xl px-4">
+          <h1
+            class="text-white text-4xl font-black leading-tight tracking-[-0.033em] sm:text-5xl md:text-6xl lg:text-7xl">
+            Reformas y obras en Benidorm y Finestrat con más de 25 años de experiencia
+          </h1>
+          <h2 class="text-gray-200 text-base font-normal leading-normal sm:text-lg md:text-xl">
+            Ofrecemos reformas integrales, cocinas y baños, adaptándonos a tus necesidades para crear el hogar de tus
+            sueños.
+          </h2>
+          <a href="#contacto"
+            class="mt-4 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-accent text-gray-900 text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-colors shadow-lg shadow-accent/20">
+            <span class="truncate">Pedir presupuesto</span>
+          </a>
+        </div>
+      </section>
+      <div id="servicios" class="px-4 sm:px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-5">
+        <div class="layout-content-container flex flex-col w-full">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-8">
+            <div class="flex flex-col gap-2 rounded-xl p-6 glassmorphism">
+              <p class="text-base font-medium leading-normal text-gray-400">Años de experiencia</p>
+              <p class="tracking-light text-3xl font-bold leading-tight text-accent">25+</p>
+            </div>
+            <div class="flex flex-col gap-2 rounded-xl p-6 glassmorphism">
+              <p class="text-base font-medium leading-normal text-gray-400">Zona de trabajo</p>
+              <p class="tracking-light text-3xl font-bold leading-tight text-accent">Benidorm y Finestrat</p>
+            </div>
+          </div>
+          <h2 class="text-text-dark text-[28px] font-bold leading-tight tracking-[-0.015em] pt-16 pb-6">Nuestros
+            Servicios</h2>
+          <div class="grid grid-cols-4 grid-rows-2 gap-6 auto-rows-[minmax(0,_1fr)]">
+            <div class="flex flex-col gap-3 col-span-4 md:col-span-2 row-span-1">
+              <div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg border border-border-color"
+                data-alt="A fully renovated open-plan living space with new flooring and lighting."
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDet9Ch-4W4bEUwnV8ZncEWPz15fG3BB38rMICR0GVGsT1gHRJxogx751NnJKl4ZU51Qo-UuLhXbwspR4UNgykM2I3LXuBVf6NqQWj0HjSDxjCF6DIm725ZKCPAryIi_wtNCXCelyp0ypGSs_9MeGJr5x1e0oeAxztuKhKNMoxHG5DM2c_zzaKfFRmWQxFEqnDtUbYkJlrfzYJI_AgKdLt92qqXMTwM-dY-lZYX6EgKz9YURRE8y6RR7N-rVyU328-EODlFwuYqyQg");'>
+              </div>
+              <div class="flex flex-col gap-1 mt-3">
+                <p class="text-lg font-medium leading-normal text-text-dark">Reformas integrales de vivienda</p>
+                <p class="text-gray-400 text-sm font-normal leading-normal">Transformamos tu hogar por completo, desde
+                  la distribución hasta los acabados finales.</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-3 col-span-2 md:col-span-1 row-span-1">
+              <div
+                class="w-full h-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-lg border border-border-color"
+                data-alt="A modern bathroom with walk-in shower and new tiling."
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbOyxFCJk-vBBCLlytLdWA-Kc8hTNKZEOLKYgpEnrrp447tlzyWJ5-SHJLo1jYpeH39oJupUDZwusQw47HTmGH2mYWkEPBQcw9LDqGUIXlGbnbOpAA6xD5csuE8yzT3FmSXUh7XoRo_NTUHNgXPUwd7YbXCUmKFW6gCecUXfVMtO9-HD5R_pFcbFmegWsD5JRapfxoUInxdwZbsqL91vTHgAnLKfRivlL_Ixo4kyLfoWiu74jlxm2iHwS4uE3Jn_PQt86g-HeJ5hY");'>
+              </div>
+              <div class="flex flex-col gap-1 mt-3">
+                <p class="text-lg font-medium leading-normal text-text-dark">Reforma de baño</p>
+                <p class="text-gray-400 text-sm font-normal leading-normal">Creamos baños modernos y funcionales,
+                  optimizando el espacio y la calidad.</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-3 col-span-2 md:col-span-1 row-span-1">
+              <div
+                class="w-full h-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-lg border border-border-color"
+                data-alt="A custom-designed kitchen with new cabinets and an island."
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsoRUDkM4bV3EBS5awG2xYqRd93k7ZbMEnr7fVeEHAVw4Zb86hDKeOJL4U0ObnO9RjoXD8jM5_S6wd_JB1UlmcGvhZabYChMALQ71n0rhf1E4EvaSl4_cH1L5UnkD7llRV3nF53fCFHmpY6Ufqtpr1Jg4m48xyiLxIRDY-c9XRUMznejIWNYvn_OaI3nFlH9gtnndHzaYFPyn67cnfup6pnF99z39HRIW72hvJdKKyrOi8HI1gR6f_5iQOLDT91l143q4yuQ4MnXw");'>
+              </div>
+              <div class="flex flex-col gap-1 mt-3">
+                <p class="text-lg font-medium leading-normal text-text-dark">Reforma de cocina</p>
+                <p class="text-gray-400 text-sm font-normal leading-normal">Diseñamos la cocina de tus sueños,
+                  combinando estética y funcionalidad.</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-3 col-span-4 md:col-span-2 row-span-1">
+              <div
+                class="w-full h-full bg-center bg-no-repeat aspect-[16/9] bg-cover rounded-lg border border-border-color"
+                data-alt="A construction worker laying bricks for a new wall."
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_5is6VZ84x5odfd_Q-cI7Z_a_RlqAzC3U4GHHTuW4lfeNgqd6lGpU9dGCFA5qhTJsxqchgsFKRmgPzePurNySy12-QNwbEpmv7MzUwmMSisu0orXWBRcYED0ymE2kSEIi2hiLFSUA3m0sspKRPToWMYvAYsVy2hQ7XnEskMX5iuOuyRGqYv9xJefeSyxGuWiWMGTZFCQ5PGRWAz2f0DTkS3RkdUtDr24F742h2cCzfXwtJFYh8LqT6Agf7-vPSnXadOOV0LAMr4E");'>
+              </div>
+              <div class="flex flex-col gap-1 mt-3">
+                <p class="text-lg font-medium leading-normal text-text-dark">Obras y albañilería en general</p>
+                <p class="text-gray-400 text-sm font-normal leading-normal">Realizamos todo tipo de obras menores y
+                  trabajos de albañilería con la máxima profesionalidad.</p>
+              </div>
+            </div>
+          </div>
+          <div id="quienes-somos" class="py-16">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-12 items-center">
+              <div class="md:col-span-3">
+                <img class="w-full h-auto object-cover rounded-lg"
+                  data-alt="A friendly portrait of two construction professionals, Toni and Juan."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwWmdchtFyi5x2-M1bZxxgFJMs004rLHjVx_oV_Yq6Q3JN6ZTmX3bcxNKFeDXLPxuDuKbo--VQP1D-0NxUJ494IsmsYKeefTGg8rpq-k6xTVQgLa9KnvtqJgegnJGpCqwMJb__fyEh7pfMiOdi6O_gicvDplCQj25pnvQ0Qu9huKBxmYp0ICNwJHE2gp8_SBPq3yrDNiXnNFMZXqqFLuWbVuhh2wFQwEWgyc2KiLIqgSYJL93kkK3iwB2apE6vkOr_5OCxn4q97R4" />
+              </div>
+              <div class="flex flex-col gap-4 md:col-span-2">
+                <h2 class="text-3xl font-bold leading-tight tracking-[-0.015em]">Quiénes somos</h2>
+                <p class="text-gray-300">Somos Toni y Juan, dos profesionales apasionados por la construcción y las
+                  reformas con más de 25 años de experiencia en el sector. Nuestra misión es transformar espacios y
+                  cumplir los sueños de nuestros clientes a través de un trabajo de calidad, un trato cercano y un
+                  compromiso total con cada proyecto.</p>
+                <p class="text-gray-300">Creemos en la comunicación constante y la transparencia, asegurándonos de que
+                  cada detalle cumpla con tus expectativas. Para nosotros, cada reforma es una oportunidad para crear un
+                  hogar único y funcional.</p>
+              </div>
+            </div>
+          </div>
+          <div id="contacto" class="py-10">
+            <div
+              class="flex flex-col md:flex-row gap-8 items-stretch bg-blue-900/40 text-white rounded-2xl overflow-hidden border border-border-color">
+              <div class="w-full md:w-1/2 p-8 flex flex-col justify-center gap-4">
+                <h2 class="text-3xl font-bold leading-tight">¿Listo para empezar tu proyecto?</h2>
+                <p class="text-gray-300">Contacta con nosotros sin compromiso. Estaremos encantados de asesorarte y
+                  ofrecerte un presupuesto a medida para la reforma de tus sueños.</p>
+                <div class="flex items-center gap-4 mt-4 bg-white/5 p-4 rounded-lg border border-white/10">
+                  <span class="material-symbols-outlined text-accent text-3xl">call</span>
+                  <div>
+                    <p class="text-sm text-gray-300">Llámanos</p>
+                    <a class="font-bold text-lg hover:underline" href="tel:+34000000000">+34 000 000 000</a>
+                  </div>
+                </div>
+                <div class="flex items-center gap-4 mt-2 bg-white/5 p-4 rounded-lg border border-white/10">
+                  <span class="material-symbols-outlined text-accent text-3xl">mail</span>
+                  <div>
+                    <p class="text-sm text-gray-300">Escríbenos</p>
+                    <a class="font-bold text-lg hover:underline" href="mailto:info@toniyjuan.com">info@toniyjuan.com</a>
+                  </div>
+                </div>
+              </div>
+              <div class="w-full md:w-1/2 p-8 glassmorphism">
+                <h3 class="text-xl font-bold mb-4 text-text-dark">Pide tu presupuesto online</h3>
+                <form id="contact-form" action="#" class="space-y-4">
+                  <div>
+                    <label class="block text-sm font-medium text-gray-300" for="name">Nombre</label>
+                    <input class="mt-1 block w-full rounded-lg shadow-sm sm:text-sm form-input" id="name" name="name"
+                      type="text" />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium text-gray-300" for="email">Email o Teléfono</label>
+                    <input class="mt-1 block w-full rounded-lg shadow-sm sm:text-sm form-input" id="email" name="email"
+                      type="text" />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium text-gray-300" for="message">Mensaje</label>
+                    <textarea class="mt-1 block w-full rounded-lg shadow-sm sm:text-sm form-input" id="message"
+                      name="message" rows="4"></textarea>
+                  </div>
+                  <button
+                    class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-sm font-medium text-gray-900 bg-accent hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent transition-colors shadow-glow-accent"
+                    type="submit">
+                    Enviar
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <a href="https://wa.me/34000000000" target="_blank"
+      class="fixed bottom-6 right-6 flex items-center justify-center size-14 bg-green-500 rounded-full shadow-lg hover:bg-green-600 transition-colors shadow-green-500/30">
+      <svg class="h-8 w-8 text-white" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.371-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.296-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.289.173-1.414z">
+        </path>
+      </svg>
+    </a>
+  </div>
+
+  <div id="mobile-menu" class="fixed inset-0 z-40 hidden bg-black/50 backdrop-blur-sm">
+    <div class="fixed right-0 top-0 h-full w-64 bg-background-dark p-6 shadow-xl glassmorphism">
+      <div class="flex justify-end mb-6">
+        <button id="close-menu-btn" class="text-gray-300 hover:text-white">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-4">
+        <a class="text-lg font-medium text-gray-300 hover:text-white transition-colors"
+          href="servicios.html">Servicios</a>
+        <a class="text-lg font-medium text-gray-300 hover:text-white transition-colors"
+          href="quienes-somos.html">Quiénes somos</a>
+        <a class="text-lg font-medium text-gray-300 hover:text-white transition-colors"
+          href="proyectos.html">Proyectos</a>
+        <a class="text-lg font-medium text-gray-300 hover:text-white transition-colors" href="#contacto"
+          onclick="toggleMenu()">Contacto</a>
+      </nav>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu Logic
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const closeMenuBtn = document.getElementById('close-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    function toggleMenu() {
+      mobileMenu.classList.toggle('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMenu);
+    closeMenuBtn.addEventListener('click', toggleMenu);
+
+    // Close menu when clicking outside
+    mobileMenu.addEventListener('click', (e) => {
+      if (e.target === mobileMenu) {
+        toggleMenu();
+      }
+    });
+
+    // Contact Form Logic
+    const contactForm = document.getElementById('contact-form');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Gracias por tu mensaje. Nos pondremos en contacto contigo pronto.');
+      contactForm.reset();
+    });
+  </script>
+</body>
+
+</html>
